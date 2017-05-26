@@ -20,5 +20,5 @@ São elas:
 * **Program** - Classe criada para cuidar da criação, destruição e vinculação (link) dos shaders.
 * **Shader** - Classe que cuida do carregamento dos códigos dos shaders.
 * **Texture** - Classe de manipulação de texturas.
-* **Mesh**
-* **Model**
+* **Mesh** - Classe que cuida somente do carregamento de arquivos .obj para a memória.
+* **Model** - Classe que realiza a criação e manutenção do VAO e do(s) VBO(s) a partir dos dados objetos por um Mesh.
