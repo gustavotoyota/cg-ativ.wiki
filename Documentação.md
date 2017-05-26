@@ -7,4 +7,4 @@ Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
 * glew - Utilizado para o carregamento das funções do OpenGL
 * stb - Utilizado para o carregamento de texturas
 
-## Implementação
+## Facebook
