@@ -11,7 +11,7 @@ Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
 ### Classes de matemática
 Desenvolvemos diversas classes para auxiliar nos cálculos do projeto.
 São elas:
-* **vec2**
+* **vec2** - A classe vec2 representa um vetor de 2 dimensões. Ela pode realizar operações com outros vec2, possui algumas funções simples e pode realizar um produto vetorial com outro vec2, em que retorna somente o valor de z.
 * **vec3**
 * **vec4**
 * **mat4**
