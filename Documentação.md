@@ -12,7 +12,8 @@ Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
 Desenvolvemos diversas classes para auxiliar nos cálculos do projeto.
 São elas: vec2, vec3, vec4 e mat4.
 ### Classes de gráficos
-* **Window**
+* **Window**  
+A classe Window foi criada para auxiliar na manipulação da janela, realizando somente a inicialização e finalização do objeto SDL.
 * **Program**
 * **Shader**
 * **Texture**
