@@ -3,6 +3,6 @@ Este projeto tem como objetivo a aplicação de conceitos da matéria de Computa
 
 ## Implementação
 Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
-* glew
-* SDL
-* stb
+* SDL - Utilizado para a manipulação da janela da aplicação
+* glew - Utilizado para o carregamento das funções do OpenGL
+* stb - Utilizado para o carregamento de texturas
