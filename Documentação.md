@@ -1,5 +1,5 @@
 ## Objetivos
-Este projeto tem como objetivo a aplicação de conceitos da matéria de Computação Gráfica.
+Este projeto tem como objetivo a aplicação de conceitos passados na matéria de Computação Gráfica.
 
 ## Implementação
 Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
