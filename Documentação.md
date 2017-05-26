@@ -1,4 +1,4 @@
-# Objetivos
+## Objetivos
 Este projeto tem como objetivo a aplicação de conceitos passados na matéria de Computação Gráfica.
 
 ## Dependências
@@ -9,4 +9,12 @@ Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
 
 ## Implementação
 ### Classes de matemática
+Desenvolvemos diversas classes para auxiliar nos cálculos do projeto.
+São elas: vec2, vec3, vec4 e mat4.
 ### Classes de gráficos
+* **Window**
+* **Program**
+* **Shader**
+* **Texture**
+* **Mesh**
+* **Model**
