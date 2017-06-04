@@ -1,6 +1,9 @@
 ## Objetivos
 Este projeto tem como objetivo a aplicação de conceitos passados na matéria de Computação Gráfica.
 
+## Como utilizar
+Execute o _make_ na pasta principal para gerar o executável.
+
 ## Dependências
 Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
 * SDL - Utilizado para a manipulação da janela da aplicação.
