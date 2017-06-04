@@ -12,7 +12,7 @@ Para a implementação da aplicação, utilizamos as seguintes bibliotecas:
 
 ## Implementação
 ### Classes de matemática
-Desenvolvemos diversas classes para auxiliar nos cálculos do projeto.
+Desenvolvemos diversas classes para auxiliar nos cálculos do projeto. Estas são baseadas nos tipos existentes no GLSL.
 São elas:
 * **vec2** - A classe vec2 representa um vetor de duas dimensões. Ela pode realizar operações com outros vec2, possui algumas funções simples e pode realizar um produto vetorial com outro vec2, em que retorna somente o valor de z do resultado.
 * **vec3** - A classe vec3 representa um vetor de três dimensões. Retorna um vec3 em seu produto vetorial.
