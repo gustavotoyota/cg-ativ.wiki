@@ -1,5 +1,3 @@
-
-***
 **# Computação Gráfica - Atividade 5**
  
 Guilherme Yutaka Nishioka - 620246
@@ -42,5 +40,3 @@ Controles do jogo:
 * Movimentar: Teclas de seta (←, ↑, →  e ↓)
 * Atirar: Tecla Z
 * Pausar: Tecla Esc
-
-***
