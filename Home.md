@@ -1,7 +1,8 @@
 # *Computação Gráfica - Atividade 5*
  
-* Guilherme Yutaka Nishioka - 620246
-* Gustavo Takachi Toyota - 620416
+Guilherme Yutaka Nishioka - 620246
+
+Gustavo Takachi Toyota - 620416
  
 ## **Sobre a atividade**
  
