@@ -1,4 +1,4 @@
-## Objetivos
+## Objetivo
 Este projeto tem como objetivo a aplicação de conceitos passados na matéria de Computação Gráfica.
 
 ## Como utilizar
