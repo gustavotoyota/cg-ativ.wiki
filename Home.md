@@ -28,12 +28,12 @@ O projeto consistirá de:
 1. Interface gráfica simples (utilizando retângulos texturizados)
 2. Física bidimensional simples (o componente de altitude é descartado)
 3. Cinco objetos (todos texturizados):
-* Um objeto para representar o jogador (objeto articulado)
-* Três objetos para representar os inimigos (um criado com curvas bézier)
-* Um objeto para representar o cenário do jogo
+  * Um objeto para representar o jogador (objeto articulado)
+  * Três objetos para representar os inimigos (um criado com curvas bézier)
+  * Um objeto para representar o cenário do jogo
 4. Dois conjuntos de shaders (programs):
-* Um program para a interface gráfica do usuário (sem iluminação)
-* Um program para a renderização com iluminação (mapa e personagens)
+  * Um program para a interface gráfica do usuário (sem iluminação)
+  * Um program para a renderização com iluminação (mapa e personagens)
  
  
 Controles do jogo:
