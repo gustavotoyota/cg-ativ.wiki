@@ -7,18 +7,18 @@ Gustavo Takachi Toyota - 620416
  
 Para a atividade 5 de Computação Gráfica, devemos utilizar dos conceitos apresentados em sala de aula para criar um projeto de jogo ou animação, respeitando os seguintes requerimentos:
 * Conter pelo menos:
-** Dois objetos carregados de arquivos
-** Uma forma simples
-** Cinco objetos no total
-** Dois movimentos distintos
+* * Dois objetos carregados de arquivos
+* * Uma forma simples
+* * Cinco objetos no total
+* * Dois movimentos distintos
 * Usar pelo menos:
-** Uma curva de bézier
-** Textura em algum modelo OBJ
-** Textura em algum objeto simples
-** Shader próprio com cálculo de iluminação
-** Duas posições distintas de câmera
-** Alguma iteração do usuário (teclado ou mouse)
-** Um objeto articulado (uso movimento relativo)
+* * Uma curva de bézier
+* * Textura em algum modelo OBJ
+* * Textura em algum objeto simples
+* * Shader próprio com cálculo de iluminação
+* * Duas posições distintas de câmera
+* * Alguma iteração do usuário (teclado ou mouse)
+* * Um objeto articulado (uso movimento relativo)
  
 ## **Nosso projeto**
  
