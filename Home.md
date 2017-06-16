@@ -25,13 +25,13 @@ Para a atividade 5 de Computação Gráfica, devemos utilizar dos conceitos apre
 Decidimos que o nosso projeto consistirá no desenvolvimento de um jogo de ação em terceira pessoa, baseado no jogo para mobile Minigore. O objetivo do jogador é sobreviver a um apocalipse zumbi matando todos os inimigos com suas armas.
  
 O projeto consistirá de:
-1. Interface gráfica simples (utilizando retângulos texturizados)
-2. Física bidimensional simples (o componente de altitude é descartado)
-3. Cinco objetos (todos texturizados):
+* Interface gráfica simples (utilizando retângulos texturizados)
+* Física bidimensional simples (o componente de altitude é descartado)
+* Cinco objetos (todos texturizados):
   * Um objeto para representar o jogador (objeto articulado)
   * Três objetos para representar os inimigos (um criado com curvas bézier)
   * Um objeto para representar o cenário do jogo
-4. Dois conjuntos de shaders (programs):
+* Dois conjuntos de shaders (programs):
   * Um program para a interface gráfica do usuário (sem iluminação)
   * Um program para a renderização com iluminação (mapa e personagens)
  
