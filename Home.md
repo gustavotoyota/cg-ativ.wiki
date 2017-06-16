@@ -5,7 +5,7 @@ Gustavo Takachi Toyota - 620416
  
 ## **Sobre a atividade**
  
-		Para a atividade 5 de Computação Gráfica, devemos utilizar dos conceitos apresentados em sala de aula para criar um projeto de jogo ou animação, respeitando os seguintes requerimentos:
+Para a atividade 5 de Computação Gráfica, devemos utilizar dos conceitos apresentados em sala de aula para criar um projeto de jogo ou animação, respeitando os seguintes requerimentos:
 Conter pelo menos:
 Dois objetos carregados de arquivos
 Uma forma simples
@@ -22,7 +22,7 @@ Um objeto articulado (uso movimento relativo)
  
 ## **Nosso projeto**
  
-		Decidimos que o nosso projeto consistirá no desenvolvimento de um jogo de ação em terceira pessoa, baseado no jogo para mobile Minigore. O objetivo do jogador é sobreviver a um apocalipse zumbi matando todos os inimigos com suas armas.
+Decidimos que o nosso projeto consistirá no desenvolvimento de um jogo de ação em terceira pessoa, baseado no jogo para mobile Minigore. O objetivo do jogador é sobreviver a um apocalipse zumbi matando todos os inimigos com suas armas.
  
 O projeto consistirá de:
 1. Interface gráfica simples (utilizando retângulos texturizados)
