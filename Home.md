@@ -23,7 +23,7 @@ Para a atividade 5 de Computação Gráfica, devemos utilizar dos conceitos apre
  
 ## **Nosso projeto**
  
-Decidimos que o nosso projeto consistirá no desenvolvimento de um jogo de ação em terceira pessoa, baseado no jogo para mobile Minigore. O objetivo do jogador é sobreviver a um apocalipse zumbi matando todos os inimigos com suas armas.
+Decidimos que o nosso projeto consistirá no desenvolvimento de um jogo de ação em terceira pessoa, baseado no jogo para mobile Minigore. O objetivo do jogador é sobreviver a um apocalipse zumbi utilizando armas para os inimigos.
  
 O projeto consistirá de:
 * Interface gráfica simples (utilizando retângulos texturizados)
