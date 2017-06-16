@@ -1,4 +1,4 @@
-**# Computação Gráfica - Atividade 5**
+# *Computação Gráfica - Atividade 5*
  
 Guilherme Yutaka Nishioka - 620246
 Gustavo Takachi Toyota - 620416
