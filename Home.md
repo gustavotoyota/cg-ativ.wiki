@@ -41,3 +41,18 @@ O projeto desta atividade foi construído emcima dos códigos da atividade 4. As
 ## **Funcionalidades extras**
 
 Os cálculos da física do jogo são mais precisos quando se tem um passo de tempo fixo (fixed time step). Para manter uma boa precisão dos cálculos de física, foi desenvolvido um controle de frames por segundo (FPS) que mantém as taxas dos cálculos e das renderizações em 30 por segundo.
+
+## **Compilação**
+
+Execute o make na pasta principal para gerar o executável.
+
+## **Manual do jogo**
+### **Objetivo**
+
+O objetivo do jogo é sobreviver ao ataque de um apocalipse zumbi, matando todos os inimigos com sua arma de fogo enquanto você se desvia deles para não ser morto.
+
+### **Controles**
+Iniciar o jogo - Barra de espaço
+Movimentar - Teclas W, A, S e D
+Movimento do mouse - Mirar
+Botão esquerdo do mouse - Atirar
