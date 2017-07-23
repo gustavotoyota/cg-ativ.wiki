@@ -39,7 +39,7 @@ Os cálculos da física do jogo são mais precisos quando se tem um passo de tem
 ## **Compilação**
 Execute o make na pasta principal para gerar o executável.
 
-## **Manual do jogo**
+## **Sobre o jogo**
 ### **Objetivo**
 O objetivo do jogo é sobreviver ao ataque de um apocalipse zumbi, matando todos os inimigos com sua arma de fogo enquanto você se desvia deles para não ser morto.
 
@@ -52,3 +52,5 @@ Movimento do mouse - Mirar
 
 Botão esquerdo do mouse - Atirar
 
+## **Continuações futuras**
+Planejamos realizar um sistema de dinheiro, em que cada monstro matado irá te dar uma certa quantia. Com isso, pensamos em adicionar novas armas para ser compradas, porém mudando a jogabilidade adicionando um limite de munição para cada tipo de arma. Sendo assim, os jogadores teriam que ser mais cautelosos para não gastarem muita munição e perder a arma. Além disso, planejamos realizar outras fases com obstáculos e monstros diferentes, visando o entretenimento dos jogadores.
