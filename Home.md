@@ -1,15 +1,12 @@
 # *Computação Gráfica - Atividade Final*
- 
 Guilherme Yutaka Nishioka - 620246
 
 Gustavo Takachi Toyota - 620416
  
 ## **Sobre a atividade**
- 
 Para a atividade 5 de Computação Gráfica, devemos utilizar dos conceitos apresentados em sala de aula para criar um projeto de jogo ou animação, respeitando os seguintes requerimentos:
 
 ## **Requisitos**
-
 Na atividade 5, foram definidos os seguintes requisitos:
 * Conter pelo menos:
   * Dois objetos carregados de arquivos
@@ -28,31 +25,30 @@ Na atividade 5, foram definidos os seguintes requisitos:
 Destes requisitos, não foram cumpridos a utilização de curvas bézier, formas simples, objeto articulado, duas posições distintas de câmera e dois movimentos distintos. Houveram dificuldades para encontrar uma maneira apropriada de dispor destes requisitos no nosso projeto em específico.
  
 ## **Dificuldades**
- 
 Houveram dificuldades 
 
 ## **Implementação**
-
 O projeto desta atividade foi construído emcima dos códigos da atividade 4. As únicas modificações realizadas foram:
 * Adição da classe mat3, para manipulação de matrizes tridimensionais.
 * Adição das classes de física bidimensional (phys2).
 * Modificação da main do projeto, para a construção da lógica do jogo.
 
 ## **Funcionalidades extras**
-
 Os cálculos da física do jogo são mais precisos quando se tem um passo de tempo fixo (fixed time step). Para manter uma boa precisão dos cálculos de física, foi desenvolvido um controle de frames por segundo (FPS) que mantém as taxas dos cálculos e das renderizações em 30 por segundo.
 
 ## **Compilação**
-
 Execute o make na pasta principal para gerar o executável.
 
 ## **Manual do jogo**
 ### **Objetivo**
-
 O objetivo do jogo é sobreviver ao ataque de um apocalipse zumbi, matando todos os inimigos com sua arma de fogo enquanto você se desvia deles para não ser morto.
 
 ### **Controles**
 Iniciar o jogo - Barra de espaço
+
 Movimentar - Teclas W, A, S e D
+
 Movimento do mouse - Mirar
+
 Botão esquerdo do mouse - Atirar
+
