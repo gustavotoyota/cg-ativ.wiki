@@ -29,21 +29,15 @@ Destes requisitos, não foram cumpridos a utilização de curvas bézier, formas
  
 ## **Dificuldades**
  
-Decidimos que o nosso projeto consistirá no desenvolvimento de um jogo de ação em terceira pessoa, baseado no jogo para mobile Minigore. O objetivo do jogador é sobreviver a um apocalipse zumbi utilizando armas para matar os inimigos.
- 
-O projeto consistirá de:
-* Interface gráfica simples (utilizando retângulos texturizados)
-* Física bidimensional simples (o componente de altitude é descartado)
-* Cinco objetos (todos texturizados):
-  * Um objeto para representar o jogador (objeto articulado)
-  * Três objetos para representar os inimigos (um criado com curvas bézier)
-  * Um objeto para representar o cenário do jogo
-* Dois conjuntos de shaders (programs):
-  * Um program para a interface gráfica do usuário (sem iluminação)
-  * Um program para a renderização com iluminação (mapa e personagens)
- 
- 
-Controles do jogo:
-* Movimentar: Teclas de seta (←, ↑, →  e ↓)
-* Atirar: Tecla Z
-* Pausar: Tecla Esc
+Houveram dificuldades 
+
+## **Implementação**
+
+O projeto desta atividade foi construído emcima dos códigos da atividade 4. As únicas modificações realizadas foram:
+* Adição da classe mat3, para manipulação de matrizes tridimensionais.
+* Adição das classes de física bidimensional (phys2).
+* Modificação da main do projeto, para a construção da lógica do jogo.
+
+## **Funcionalidades extras**
+
+Os cálculos da física do jogo são mais precisos quando se tem um passo de tempo fixo (fixed time step). Para manter uma boa precisão dos cálculos de física, foi desenvolvido um controle de frames por segundo (FPS) que mantém as taxas dos cálculos e das renderizações em 30 por segundo.
