@@ -34,7 +34,7 @@ O projeto desta atividade foi construído emcima dos códigos da atividade 4. As
 * Modificação da main do projeto, para a construção da lógica do jogo.
 
 ## **Funcionalidades extras**
-Os cálculos da física do jogo são mais precisos quando se tem um passo de tempo fixo (fixed time step). Para manter uma boa precisão dos cálculos de física, foi desenvolvido um controle de frames por segundo (FPS) que mantém as taxas dos cálculos e das renderizações em 30 por segundo.
+Os cálculos da física do jogo são mais precisos quando se tem um passo de tempo fixo (fixed time step). Para manter uma boa precisão dos cálculos de física, foi desenvolvido um controle de tempo que mantém as taxas dos cálculos e das renderizações em 30 frames por segundo.
 
 ## **Compilação**
 Execute o make na pasta principal para gerar o executável.
