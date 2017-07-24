@@ -1,5 +1,5 @@
 # *Computação Gráfica - Atividade Final*
-Guilherme Yutaka Nishioka - 620246 
+Guilherme Yutaka Nishioka - 620246  
 Gustavo Takachi Toyota - 620416
  
 ## **Sobre a atividade**
