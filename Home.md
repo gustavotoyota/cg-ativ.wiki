@@ -25,7 +25,9 @@ Na atividade 5, foram definidos os seguintes requisitos:
 Destes requisitos, não foram cumpridos a utilização de curvas bézier, formas simples, objeto articulado, duas posições distintas de câmera e dois movimentos distintos. Houveram dificuldades para encontrar uma maneira apropriada de dispor destes requisitos no nosso projeto em específico.
  
 ## **Dificuldades**
-Houveram dificuldades 
+Como o projeto só pôde ser testado em múltiplas plataformas por máquina virtual, sofremos algumas restrições nas versões do GLSL e OpenGL que poderiamos usar. Isso trouxe dificuldades, por exemplo, no desenvolvimento do shader de iluminação, devido à versão do GLSL escolhida não permitir a conversão de mat4 para mat3. Este problema foi resolvido com o envio de ambas as matrizes mat3 e mat4 para o shader através de uniforms.
+
+Houveram também dificuldades na adaptação do código ao Windows. Como queriamos desvincular o nosso projeto totalmente do Visual Studio (IDE com o qual o projeto foi desenvolvido), resolvemos utilizar para a compilação o g++ do MinGW. Este, porém, possui algumas diferenças em relação ao g++ do Ubuntu, como por exemplo: o g++ do MinGW requer configurações da hash para a utilização do unordered_map em alguns casos. Utilizamos um map nesse para resolver isso.
 
 ## **Implementação**
 O projeto desta atividade foi construído emcima dos códigos da atividade 4. As únicas modificações realizadas foram:
