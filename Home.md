@@ -45,9 +45,9 @@ Execute o make na pasta principal para gerar o executável.
 O objetivo do jogo é sobreviver ao ataque de um apocalipse zumbi, matando todos os inimigos com sua arma de fogo enquanto você se desvia deles para não ser morto.
 
 ### **Controles**
-Iniciar o jogo - Barra de espaço 
-Movimentar - Teclas W, A, S e D 
-Movimento do mouse - Mirar 
+Iniciar o jogo - Barra de espaço  
+Movimentar - Teclas W, A, S e D  
+Movimento do mouse - Mirar  
 Botão esquerdo do mouse - Atirar
 
 ## **Continuações futuras**
