@@ -42,7 +42,7 @@ O jogo foi estruturado em quatro cenas. A separação em cenas modulariza o jogo
 
 Cada cena possui sua classe, contendo informações e funções acerca da cena. As cenas de menu, vitória e morte são semelhantes, somente renderizando retângulos de texturas diferentes na tela. Nessas cenas, o usuário é direcionado à cena do jogo caso aperte a tecla espaço.
 
-Na cena do jogo são tratadas todas as lógicas do jogo.
+Na cena do jogo são tratadas todas as lógicas do jogo, como a física, movimentação do personagem, etc.
 
 ## **Funcionalidades extras**
 Para a implementação da física bidimensional, criamos uma biblioteca chamada phys2. Esta biblioteca utiliza o método de Euler para a integração da posição dos objetos, e permite somente a utilização de círculos e retângulos não-rotacionáveis para simulação.
